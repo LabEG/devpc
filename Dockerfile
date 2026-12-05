@@ -1,5 +1,5 @@
 
-FROM labeg/centos-lxqt-vnc:44
+FROM labeg/centos-lxqt-vnc:45
 
 ENV DONT_PROMPT_WSL_INSTALL=true
 
