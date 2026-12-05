@@ -22,8 +22,8 @@ RUN dnf install -y geany git code falkon dotnet-sdk-11.0 nodejs && \
       rm -rf /var/cache/dnf/*
 
 # add vscode icon to quicklaunch
-RUN echo 'apps/3/desktop=/usr/share/applications/code.desktop' >> ${HOME}/.config/lxqt/panel.conf
-RUN sed -i 's|/usr/share/code/code|/usr/share/code/code --no-sandbox|g' /usr/share/applications/code.desktop
+RUN echo 'apps/3/desktop=/usr/share/applications/com.microsoft.VSCode.desktop' >> ${HOME}/.config/lxqt/panel.conf
+RUN sed -i 's|/usr/share/code/code|/usr/share/code/code --no-sandbox|g' /usr/share/applications/com.microsoft.VSCode*.desktop
 
 RUN chown headless:headless -R ${HOME}
 USER headless
