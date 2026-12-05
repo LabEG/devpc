@@ -15,7 +15,7 @@ USER root
 # dotnet vscode nodejs
 RUN sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
 
-RUN dnf install -y geany git code falkon dotnet-sdk-10.0 nodejs && \
+RUN dnf install -y geany git code falkon dotnet-sdk-11.0 nodejs && \
       npm install -g typescript npm-check-updates && \
       dotnet --version && node -v && tsc -v && \
       dnf clean all && \
